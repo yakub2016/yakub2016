@@ -10,7 +10,7 @@
   </a>
   &nbsp;&nbsp;
   <a href="mailto:yakub2016@gmail.com">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" width="30"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" width="30"/>
   </a>
 </p>
 
