@@ -73,8 +73,20 @@ I'm **Yakub Moodu** from India 🇮🇳
 ## 🔥 My Stats
 
 <div align="center">
- 
-  <img src="https://streak-stats.demolab.com?user=yakub2016&locale=en&mode=daily&theme=nightowl&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yakub2016&radius=16&theme=react&area=true&order=5&hide_title=true&hide_border=true&bg_color=black" height="300" alt="activity-graph graph"  />
+  <a href="https://github.com/yakub2016">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=yakub2016&show_icons=true&theme=algolia&include_all_commits=true&count_private=false"/>
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=yakub2016&layout=compact&langs_count=8&theme=algolia"/>
+  </a>
+</div>
+
+<div align="center">
+  <img
+    src="https://nirzak-streak-stats.vercel.app/?user=yakub2016&theme=dark&hide_border=false"
+    height="150"
+  />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=yakub2016&radius=16&theme=react&area=true&hide_title=true&hide_border=true&bg_color=black"
+    height="300"
+  />
 </div>
 
