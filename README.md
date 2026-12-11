@@ -1,9 +1,17 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,60:312E81,100:6366F1&height=230&section=header&text=Yakub%20Moodu&fontSize=64&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer&descSize=20&descAlignY=60&descColor=C7D2FE" width="100%"/>
+  <a href="https://yakub-moodu.vercel.app/">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,60:312E81,100:6366F1&height=230&section=header&text=Yakub%20Moodu&fontSize=64&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer&descSize=20&descAlignY=60&descColor=C7D2FE" width="100%"/>
+  </a>
 </p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=1200&color=A5B4FC&center=true&vCenter=true&width=600&lines=Building+scalable+APIs+with+Spring+Boot+%26+Node.js;Crafting+clean+interfaces+with+React;Deploying+to+production+on+AWS" alt="Typing SVG"/>
+</p>
+
+<p align="center">
+  <a href="https://yakub-moodu.vercel.app/">
+    <img src="https://img.shields.io/badge/View%20My%20Portfolio-6366F1?style=for-the-badge&logo=vercel&logoColor=white&labelColor=312E81" height="40"/>
+  </a>
 </p>
 
 <p align="center">
@@ -30,6 +38,24 @@ I'm a **Full-Stack Developer** at **Spack Solutions**, Hyderabad. I design and b
 <p align="left">
   <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,react,ts,js,tailwind,mysql,postgres,mongodb,aws,nginx,linux,git&perline=15&theme=dark"/>
 </p>
+
+<br/>
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="28"/> Portfolio
+
+<table>
+  <tr>
+    <td>
+      <a href="https://yakub-moodu.vercel.app/">
+        <img src="https://img.shields.io/badge/yakub--moodu.vercel.app-0F172A?style=for-the-badge&logo=googlechrome&logoColor=A5B4FC"/>
+      </a>
+      <br/><br/>
+      An animated portfolio built with <b>Next.js</b>, <b>TypeScript</b>, <b>Tailwind CSS</b> and <b>Framer Motion</b>, with projects and stats pulled live from GitHub.
+      <br/><br/>
+      <a href="https://yakub-moodu.vercel.app/"><b>Visit the live site →</b></a>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
